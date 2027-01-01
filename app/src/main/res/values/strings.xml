@@ -1,0 +1,118 @@
+<resources>
+    <string name="app_name">Kunci Anak</string>
+    <string name="tile_label">Kunci Anak</string>
+    <string name="accessibility_service_label">Kunci Anak</string>
+    <string name="accessibility_service_description">Keeps your child\'s video playing by blocking touches, navigation gestures, the notification shade, and volume keys.</string>
+
+    <string name="main_title">Kunci Anak</string>
+    <string name="main_subtitle">So your child can watch in peace</string>
+
+    <!-- Status Banner -->
+    <string name="status_active_title">Protection Ready</string>
+    <string name="status_active_desc">Accessibility service is active and running.</string>
+    <string name="status_inactive_title">Activation Required</string>
+    <string name="status_inactive_desc">Enable the Accessibility Service to intercept touches and buttons.</string>
+    <string name="grant_permission">Enable Service</string>
+    <string name="privacy_info_link">Privacy Policy and Accessibility Disclosure</string>
+
+    <!-- Privacy & Accessibility Disclosure Dialog -->
+    <string name="disclosure_dialog_title">Accessibility Service Disclosure</string>
+    <string name="disclosure_dialog_text">Kunci Anak uses Android\'s AccessibilityService API to block screen taps, navigation gestures, and hardware buttons while locked. It also receives the package name of the app in front, so it can reopen that app if your child leaves it.\n\n🔒 Screen content and keystrokes are never read. App names stay in memory only. The app has no internet permission.</string>
+    <string name="dialog_ok">Understood</string>
+    <string name="dialog_consent_agree">Accept &amp; Continue</string>
+    <string name="dialog_consent_cancel">Cancel</string>
+
+    <!-- Section: Settings -->
+    <string name="section_settings_title">SETTINGS</string>
+    <string name="volume_lock_switch_label">Lock Volume Keys</string>
+    <string name="volume_lock_switch_desc">Prevents adjusting the volume while locked</string>
+    <string name="power_lock_switch_label">Wake Screen on Power</string>
+    <string name="power_lock_switch_desc">Instantly turns the screen back on if the Power button is pressed</string>
+
+    <!-- Section: Quick Access -->
+    <string name="section_quick_access_title">QUICK ACCESS</string>
+    <string name="tile_item_title">Quick Settings Tile</string>
+    <string name="tile_item_desc">Add shortcut to your notification drawer</string>
+    <string name="btn_add_tile">Add</string>
+    <string name="btn_tile_added">Added ✓</string>
+    <string name="tile_added_success">Quick Settings tile added successfully!</string>
+    <string name="tile_already_present">The shortcut is already in your Quick Settings.</string>
+    <string name="manual_add_dialog_title">Manual Shortcut Setup</string>
+    <string name="manual_add_dialog_message">To add the quick tile manually:\n\n1. Swipe down twice from the top of the screen to open Quick Settings.\n2. Tap the Edit icon (✏️ pencil).\n3. Drag \"Kunci Anak\" into your active tiles.</string>
+
+    <!-- Section: Guide -->
+    <string name="section_guide_title">GUIDE</string>
+    <string name="guide_activate_title">How to activate the lock</string>
+    <string name="guide_act_step1_title">1. Open Quick Settings</string>
+    <string name="guide_act_step1_desc">Swipe down from the top of the screen</string>
+    <string name="guide_act_step2_title">2. Tap Kunci Anak</string>
+    <string name="guide_act_step2_desc">The touch blocker is immediately activated</string>
+
+    <string name="guide_deactivate_title">How to unlock</string>
+    <string name="guide_deactivate_desc">Hold the 🔒 icon (%1$s) for %2$s until the slider appears, lift your finger, then drag the 🔒 up to the 🔓 within 5 seconds.</string>
+
+    <!-- Actions -->
+    <string name="btn_test_lock">Lock Now</string>
+    <string name="unlocked_toast">Screen Unlocked!</string>
+    <string name="accessibility_needed_toast">Please enable the Kunci Anak accessibility service first.</string>
+
+    <!-- Switch States & Toast Formatting -->
+    <string name="state_on">ON</string>
+    <string name="state_off">OFF</string>
+    <string name="setting_state_format" translatable="false">%1$s: %2$s</string>
+
+    <!-- Floating Lock & Slider Emojis / Symbols -->
+    <string name="lock_icon_locked" translatable="false">🔒</string>
+    <string name="lock_icon_unlocked" translatable="false">🔓</string>
+    <string name="slider_direction_indicator" translatable="false">▲\n▲</string>
+
+    <!-- WakeLock Tags -->
+    <string name="wake_lock_service_tag" translatable="false">BabyTouchLock:ServiceWakeScreen</string>
+    <string name="wake_lock_activity_tag" translatable="false">BabyTouchLock:ForceWakeScreen</string>
+
+    <!-- PIN Protection -->
+    <string name="pin_switch_label">Require PIN to Unlock</string>
+    <string name="pin_switch_desc">Asks for a PIN after the unlock slider is completed</string>
+    <string name="pin_change">Change PIN</string>
+    <string name="pin_set_dialog_title">Set Unlock PIN</string>
+    <string name="pin_change_dialog_title">Change PIN</string>
+    <string name="pin_set_dialog_message">Enter a PIN of %1$d–%2$d digits. It will be required to unlock the screen.</string>
+    <string name="pin_hint">PIN</string>
+    <string name="pin_confirm_hint">Confirm PIN</string>
+    <string name="pin_current_hint">Current PIN</string>
+    <string name="pin_verify_dialog_title">Enter Current PIN</string>
+    <string name="pin_save">Save</string>
+    <string name="pin_confirm">Confirm</string>
+    <string name="pin_error_length">PIN must be %1$d–%2$d digits</string>
+    <string name="pin_error_mismatch">PINs do not match</string>
+    <string name="pin_changed_toast">PIN changed</string>
+    <string name="pin_wrong">Wrong PIN</string>
+    <string name="pin_locked_out">Too many attempts. Try again in %1$d s</string>
+    <string name="pin_pad_title">Enter PIN</string>
+    <string name="pin_cancel_description">Cancel</string>
+    <string name="pin_delete_description">Delete</string>
+    <string name="pin_key_cancel" translatable="false">✕</string>
+    <string name="pin_key_delete" translatable="false">⌫</string>
+
+    <!-- Kunci Anak additions -->
+    <string name="return_switch_label">Return to Locked App</string>
+    <string name="return_switch_desc">Reopens the app that was in front if your child leaves it</string>
+    <string name="guide_switch_label">Show Unlock Guide</string>
+    <string name="guide_switch_desc">Shows how to unlock for 5 seconds after locking</string>
+    <string name="corner_label">Padlock Position</string>
+    <string name="hold_label">Padlock Hold Time</string>
+    <string name="language_label">Language</string>
+    <string name="language_system">Follow system</string>
+    <string name="lock_guide">Screen locked\n\nTo unlock: hold 🔒 (%1$s) for %2$s, then drag it up to 🔓</string>
+    <string-array name="corner_names">
+        <item>bottom right</item>
+        <item>bottom left</item>
+        <item>top right</item>
+        <item>top left</item>
+    </string-array>
+    <string-array name="hold_names">
+        <item>0.5 seconds</item>
+        <item>1 second</item>
+        <item>2 seconds</item>
+    </string-array>
+</resources>

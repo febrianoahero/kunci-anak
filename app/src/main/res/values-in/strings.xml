@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kunci Anak</string>
+    <string name="tile_label">Kunci Anak</string>
+    <string name="accessibility_service_label">Kunci Anak</string>
+    <string name="accessibility_service_description">Menjaga video anak tetap berjalan dengan memblokir sentuhan, gestur navigasi, panel notifikasi, dan tombol volume.</string>
+    <string name="main_title">Kunci Anak</string>
+    <string name="main_subtitle">Biar anak nonton dengan tenang</string>
+    <string name="status_active_title">Siap Digunakan</string>
+    <string name="status_active_desc">Layanan aksesibilitas aktif.</string>
+    <string name="status_inactive_title">Perlu Diaktifkan</string>
+    <string name="status_inactive_desc">Aktifkan layanan aksesibilitas agar sentuhan dan tombol dapat diblokir.</string>
+    <string name="grant_permission">Aktifkan Layanan</string>
+    <string name="privacy_info_link">Privasi dan penggunaan aksesibilitas</string>
+    <string name="disclosure_dialog_title">Penggunaan Layanan Aksesibilitas</string>
+    <string name="disclosure_dialog_text">Kunci Anak memakai AccessibilityService Android untuk memblokir sentuhan, gestur navigasi, dan tombol fisik selama layar terkunci. Aplikasi ini juga menerima nama paket aplikasi yang sedang tampil, agar bisa membukanya kembali jika anak keluar.\n\n🔒 Isi layar dan ketikan tidak pernah dibaca. Nama aplikasi hanya disimpan di memori sementara. Aplikasi ini tidak memiliki izin internet.</string>
+    <string name="dialog_ok">Mengerti</string>
+    <string name="dialog_consent_agree">Setuju &amp; Lanjutkan</string>
+    <string name="dialog_consent_cancel">Batal</string>
+    <string name="section_settings_title">PENGATURAN</string>
+    <string name="volume_lock_switch_label">Kunci Tombol Volume</string>
+    <string name="volume_lock_switch_desc">Volume tidak bisa diubah selama terkunci</string>
+    <string name="power_lock_switch_label">Nyalakan Lagi Saat Power Ditekan</string>
+    <string name="power_lock_switch_desc">Layar langsung menyala lagi jika tombol power tertekan</string>
+    <string name="section_quick_access_title">AKSES CEPAT</string>
+    <string name="tile_item_title">Tombol Pengaturan Cepat</string>
+    <string name="tile_item_desc">Tambahkan pintasan ke panel notifikasi</string>
+    <string name="btn_add_tile">Tambah</string>
+    <string name="btn_tile_added">Ditambahkan ✓</string>
+    <string name="tile_added_success">Tombol berhasil ditambahkan ke Pengaturan Cepat.</string>
+    <string name="tile_already_present">Tombol sudah ada di Pengaturan Cepat.</string>
+    <string name="manual_add_dialog_title">Tambah Pintasan Manual</string>
+    <string name="manual_add_dialog_message">Cara menambahkan tombol:\n\n1. Usap dua kali dari atas layar untuk membuka Pengaturan Cepat.\n2. Ketuk ikon Edit (✏️ pensil).\n3. Seret \"Kunci Anak\" ke daftar tombol aktif.</string>
+    <string name="section_guide_title">PANDUAN</string>
+    <string name="guide_activate_title">Cara mengunci</string>
+    <string name="guide_act_step1_title">1. Buka panel cepat</string>
+    <string name="guide_act_step1_desc">Usap ke bawah dari atas layar</string>
+    <string name="guide_act_step2_title">2. Ketuk Kunci Anak</string>
+    <string name="guide_act_step2_desc">Layar langsung terkunci, anak bisa lanjut menonton</string>
+    <string name="guide_deactivate_title">Cara membuka kunci</string>
+    <string name="guide_deactivate_desc">Tahan ikon 🔒 (%1$s) selama %2$s sampai slider muncul, angkat jari, lalu geser 🔒 ke atas sampai 🔓 dalam 5 detik.</string>
+    <string name="btn_test_lock">Kunci Sekarang</string>
+    <string name="unlocked_toast">Kunci dibuka</string>
+    <string name="accessibility_needed_toast">Aktifkan dulu layanan aksesibilitas Kunci Anak.</string>
+    <string name="state_on">AKTIF</string>
+    <string name="state_off">NONAKTIF</string>
+    <string name="pin_switch_label">Wajib PIN untuk Membuka</string>
+    <string name="pin_switch_desc">Meminta PIN setelah slider digeser</string>
+    <string name="pin_change">Ubah PIN</string>
+    <string name="pin_set_dialog_title">Buat PIN</string>
+    <string name="pin_change_dialog_title">Ubah PIN</string>
+    <string name="pin_set_dialog_message">Masukkan PIN %1$d–%2$d digit. PIN ini diminta setiap kali membuka kunci.</string>
+    <string name="pin_hint">PIN</string>
+    <string name="pin_confirm_hint">Ulangi PIN</string>
+    <string name="pin_current_hint">PIN saat ini</string>
+    <string name="pin_verify_dialog_title">Masukkan PIN Saat Ini</string>
+    <string name="pin_save">Simpan</string>
+    <string name="pin_confirm">Lanjut</string>
+    <string name="pin_error_length">PIN harus %1$d–%2$d digit</string>
+    <string name="pin_error_mismatch">PIN tidak sama</string>
+    <string name="pin_changed_toast">PIN diubah</string>
+    <string name="pin_wrong">PIN salah</string>
+    <string name="pin_locked_out">Terlalu banyak percobaan. Coba lagi dalam %1$d detik</string>
+    <string name="pin_pad_title">Masukkan PIN</string>
+    <string name="pin_cancel_description">Batal</string>
+    <string name="pin_delete_description">Hapus</string>
+
+    <!-- Kunci Anak additions -->
+    <string name="return_switch_label">Kembali ke Aplikasi</string>
+    <string name="return_switch_desc">Membuka lagi aplikasi yang dikunci jika anak berhasil keluar</string>
+    <string name="guide_switch_label">Tampilkan Panduan</string>
+    <string name="guide_switch_desc">Cara membuka kunci tampil 5 detik setelah layar dikunci</string>
+    <string name="corner_label">Posisi Gembok</string>
+    <string name="hold_label">Lama Menahan Gembok</string>
+    <string name="language_label">Bahasa</string>
+    <string name="language_system">Ikuti sistem</string>
+    <string name="lock_guide">Layar terkunci\n\nUntuk membuka: tahan 🔒 (%1$s) %2$s, lalu geser ke atas sampai 🔓</string>
+    <string-array name="corner_names">
+        <item>kanan bawah</item>
+        <item>kiri bawah</item>
+        <item>kanan atas</item>
+        <item>kiri atas</item>
+    </string-array>
+    <string-array name="hold_names">
+        <item>0,5 detik</item>
+        <item>1 detik</item>
+        <item>2 detik</item>
+    </string-array>
+</resources>
